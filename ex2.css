@@ -1,0 +1,51 @@
+body{
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+.container{
+    width: 300px;
+    height: 450px;
+    background-color: hsl(0, 0%, 100%);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    box-shadow: 10px 10px 0px hsl(0, 0%, 7%);
+}
+.container .main{
+    width: 300px;
+    border-radius: 15px;
+}
+.container .learning{
+    background-color: hsl(47, 88%, 63%);
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 900;
+    display: inline-block;
+}
+.container .date{
+    font-size: 14px;
+}
+.container h1{
+    font-size: 25px;
+    font-weight: 900;
+}
+.container .text{
+    color: hsl(0, 0%, 42%);
+}
+.flex .logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.flex .name{
+    display: inline-block;
+    margin-left: 20px;
+    font-weight: 900;
+    font-size: 14px;
+}
+.flex{
+    display: flex;
+}
